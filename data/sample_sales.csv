@@ -1,0 +1,25 @@
+order_id,order_date,region,channel,category,product_name,quantity,unit_price,discount_pct
+O001,2026-01-05,South,Online,Electronics,Wireless Headphones,10,79.99,0
+O002,2026-01-05,South,Store,Furniture,Office Chair,2,199.99,0.05
+O003,2026-01-06,South,Online,Electronics,Laptop Stand,5,49.99,0
+O004,2026-01-07,West,Online,Furniture,Standing Desk,1,349.99,0.1
+O005,2026-01-08,Midwest,Store,Sports,Running Shoes,4,119.99,0
+O006,2026-01-12,South,Online,Home Goods,Coffee Maker,6,89.99,0.05
+O007,2026-01-12,West,Store,Electronics,Wireless Headphones,8,79.99,0
+O008,2026-01-15,South,Store,Home Goods,Blender,3,59.99,0
+O009,2026-01-18,South,Online,Sports,Yoga Mat,12,29.99,0.1
+O010,2026-01-20,South,Online,Furniture,Office Chair,3,199.99,0
+O011,2026-01-22,West,Online,Electronics,Laptop Stand,7,49.99,0.05
+O012,2026-01-25,Midwest,Store,Sports,Running Shoes,2,119.99,0
+O013,2026-02-02,South,Online,Home Goods,Coffee Maker,4,89.99,0
+O014,2026-02-03,West,Store,Electronics,Laptop Stand,6,49.99,0
+O015,2026-02-05,South,Online,Electronics,Wireless Headphones,9,79.99,0.05
+O016,2026-02-08,Midwest,Store,Sports,Yoga Mat,10,29.99,0
+O017,2026-02-10,South,Online,Furniture,Standing Desk,1,349.99,0.1
+O018,2026-02-12,South,Store,Home Goods,Blender,5,59.99,0
+O019,2026-02-15,West,Online,Furniture,Office Chair,2,199.99,0.05
+O020,2026-02-18,Midwest,Store,Sports,Running Shoes,3,119.99,0
+O021,2026-02-20,South,Online,Electronics,Laptop Stand,4,49.99,0
+O022,2026-02-22,South,Store,Home Goods,Coffee Maker,7,89.99,0.05
+O023,2026-02-25,West,Online,Sports,Yoga Mat,6,29.99,0
+O024,2026-02-27,Midwest,Store,Electronics,Wireless Headphones,5,79.99,0
